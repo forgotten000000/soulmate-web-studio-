@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="id" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Soulmate Web Studio | Jasa Landing Page & Custom Link Bio</title>
+    <link href="https://googleapis.com" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <canvas id="bg-canvas"></canvas>
+    <div class="glow-blob blob-1"></div>
+    <div class="glow-blob blob-2"></div>
+
+    <nav>
+        <div class="logo">Soulmate Web Studio</div>
+        <ul class="nav-links">
+            <li><a href="#keunggulan">Keunggulan</a></li>
+            <li><a href="#paket">Pilihan Paket</a></li>
+            <li><a href="#kalkulator">Simulasi Harga</a></li>
+        </ul>
+        <a href="#kalkulator" class="btn-nav">Pesan Sekarang</a>
+    </nav>
+
+    <div class="container">
+        <section class="hero">
+            <div class="badge">✨ Slot Pembuatan Minggu Ini Tersedia</div>
+            <h1>Ubah Pengunjung Jadi Pembeli dengan <span>Landing Page Modern</span></h1>
+            <p>Jasa pembuatan Website UMKM, Portofolio, dan Custom Link Bio berkecepatan tinggi. Desain eksklusif, responsif di semua HP, dan siap mendongkrak omzet bisnis Anda.</p>
+            <div class="hero-btns">
+                <a href="#kalkulator" class="btn-primary">Hitung Estimasi Biaya</a>
+                <a href="#paket" class="btn-outline">Lihat Daftar Paket</a>
+            </div>
+        </section>
+
+        <section id="keunggulan" class="features">
+            <div class="section-header">
+                <h2>Mengapa Soulmate Web Studio?</h2>
+                <p>Dibangun dengan kode bersih tanpa template berat yang bikin HP lemot.</p>
+            </div>
+            <div class="grid-3">
+                <div class="glass-card">
+                    <div class="icon-box">⚡</div>
+                    <h3>Super Cepat & Ringan</h3>
+                    <p>Ditulis langsung menggunakan HTML5, CSS3, dan JavaScript murni sehingga halaman terbuka dalam hitungan milidetik.</p>
+                </div>
+                <div class="glass-card">
+                    <div class="icon-box">📱</div>
+                    <h3>100% Mobile-First</h3>
+                    <p>Tampilan otomatis menyesuaikan layar smartphone, tablet, maupun laptop dengan navigasi yang nyaman di ibu jari.</p>
+                </div>
+                <div class="glass-card">
+                    <div class="icon-box">🚀</div>
+                    <h3>Gratis Hosting & SSL</h3>
+                    <p>Tidak perlu pusing biaya server bulanan. Website Anda langsung online dengan link aman (HTTPS) siap sebar ke bio sosmed.</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="paket" class="pricing">
+            <div class="section-header">
+                <h2>Pilih Paket Sesuai Kebutuhan</h2>
+                <p>Harga transparan sekali bayar tanpa biaya tersembunyi.</p>
+            </div>
+            <div class="grid-3">
+                <div class="glass-card price-card tilt-card">
+                    <div>
+                        <h3>Paket Basic (Link Bio)</h3>
+                        <p>Cocok untuk kreator, afiliator & olshop pemula.</p>
+                        <div class="price-amount">150 rb <span>/ sekali bayar</span></div>
+                        <ul class="feature-list">
+                            <li>1 Halaman Custom Link Bio</li>
+                            <li>Maksimal 6 Tombol Tautan (WA, IG, Shopee)</li>
+                            <li>Desain Glassmorphism & Animasi Ringan</li>
+                            <li>Gratis Subdomain Aktif</li>
+                            <li>Revisi Desain 2x</li>
+                        </ul>
+                    </div>
+                    <button class="btn-outline" onclick="selectPackage(150000, 'Paket Basic (Link Bio)')">Pilih Paket Ini</button>
+                </div>
+
+                <div class="glass-card price-card popular tilt-card">
+                    <div class="popular-tag">Paling Laris</div>
+                    <div>
+                        <h3>Paket UMKM Pro</h3>
+                        <p>Ideal untuk katalog produk & jasa profesional.</p>
+                        <div class="price-amount">300 rb <span>/ sekali bayar</span></div>
+                        <ul class="feature-list">
+                            <li>Full Landing Page (Hero, Produk, Testimoni)</li>
+                            <li>Katalog Hingga 12 Produk / Layanan</li>
+                            <li>Tombol Order Langsung ke WhatsApp</li>
+                            <li>Animasi Interaktif & Efek Hover</li>
+                            <li>Revisi Desain 4x</li>
+                        </ul>
+                    </div>
+                    <button class="btn-primary" onclick="selectPackage(300000, 'Paket UMKM Pro')">Pilih Paket Ini</button>
+                </div>
+
+                <div class="glass-card price-card tilt-card">
+                    <div>
+                        <h3>Paket Bisnis Sultan</h3>
+                        <p>Solusi lengkap dengan fitur interaktif kustom.</p>
+                        <div class="price-amount">500 rb <span>/ sekali bayar</span></div>
+                        <ul class="feature-list">
+                            <li>Desain Eksklusif + Animasi 3D / Video BG</li>
+                            <li>Formulir Pemesanan / Kalkulator Harga</li>
+                            <li>Integrasi Google Maps & Galeri Foto</li>
+                            <li>Optimasi SEO Dasar</li>
+                            <li>Revisi Sepuasnya + File Source Code</li>
+                        </ul>
+                    </div>
+                    <button class="btn-outline" onclick="selectPackage(500000, 'Paket Bisnis Sultan')">Pilih Paket Ini</button>
+                </div>
+            </div>
+        </section>
+
+        <section id="kalkulator" class="calculator-section">
+            <div class="section-header">
+                <h2>Simulasi & Pemesanan Otomatis</h2>
+                <p>Atur paket dan fitur tambahan Anda, lalu kirim rinciannya langsung ke WhatsApp kami.</p>
+            </div>
+            <div class="calc-wrapper">
+                <div class="glass-card">
+                    <div class="calc-group">
+                        <label class="group-title">1. Pilih Paket Utama:</label>
+                        <div class="radio-grid" id="pkg-options">
+                            <div class="option-box active" data-price="150000" data-name="Paket Basic (Link Bio)">
+                                <strong>Basic Bio</strong>
+                                <span>Rp 150.000</span>
+                            </div>
+                            <div class="option-box" data-price="300000" data-name="Paket UMKM Pro">
+                                <strong>UMKM Pro</strong>
+                                <span>Rp 300.000</span>
+                            </div>
+                            <div class="option-box" data-price="500000" data-name="Paket Bisnis Sultan">
+                                <strong>Bisnis Sultan</strong>
+                                <span>Rp 500.000</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="calc-group">
+                        <label class="group-title">2. Fitur Tambahan (Opsional):</label>
+                        <label class="addon-item">
+                            <span class="addon-left">
+                                <input type="checkbox" class="addon-check" data-price="50000" data-name="Jasa Penulisan Copywriting">
+                                <span>Jasa Penulisan Teks Jualan (Copywriting)</span>
+                            </span>
+                            <strong>+50 rb</strong>
+                        </label>
+                        <label class="addon-item">
+                            <span class="addon-left">
+                                <input type="checkbox" class="addon-check" data-price="75000" data-name="Layanan Kilat 24 Jam">
+                                <span>Pengerjaan Ekspres (Selesai 24 Jam)</span>
+                            </span>
+                            <strong>+75 rb</strong>
+                        </label>
+                        <label class="addon-item">
+                            <span class="addon-left">
+                                <input type="checkbox" class="addon-check" data-price="150000" data-name="Custom Domain (.com / .id)">
+                                <span>Setup Domain Pribadi (.com / .my.id)</span>
+                            </span>
+                            <strong>+150 rb</strong>
+                        </label>
+                    </div>
+                </div>
+
+                <div class="glass-card summary-box">
+                    <h3>Ringkasan Pesanan</h3>
+                    <div id="summary-details" class="summary-list">
+                        <div>• <strong>Paket Basic (Link Bio)</strong> : Rp 150.000</div>
+                    </div>
+                    <div class="total-row">
+                        <span>Total Estimasi</span>
+                        <div class="total-price" id="total-display">Rp 150.000</div>
+                    </div>
+                    <button class="btn-primary" style="width: 100%;" onclick="orderWhatsApp()">Pesan via WhatsApp Sekarang →</button>
+                </div>
+            </div>
+        </section>
+    </div>
+
+    <footer>
+        <p>© 2026 Soulmate Web Studio. Dibuat dengan kode presisi tinggi.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
